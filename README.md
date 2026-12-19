@@ -4,9 +4,9 @@ Deployment files for the public demo of **[Jeel Tayibeen TV](https://github.com/
 
 **Live demo:** https://jeeltayibeentv.web.app
 
-The demo is a static showcase of the real CMS hosted on Firebase Hosting: its pages were exported from a running copy, and a small script answers in the browser what the PHP server normally answers (live position, schedules, video library). Accounts and the administration are disabled. The sample videos below are served from this repository with GitHub Pages.
+The demo is a static showcase of the real CMS hosted on Firebase Hosting: its pages were exported from a running copy, and a small script answers in the browser what the PHP server normally answers (live position, schedules, video library). Any name and password are accepted (the "account" only lives in the browser) and the administration is disabled. Its media are streamed from the author's own server.
 
-The `Dockerfile` (and `render.yaml`) build a complete, dynamic demo for any Docker host instead: the image downloads the CMS from the main repository, adds these videos and creates a demo database (public access, administration closed).
+The `Dockerfile` (and `render.yaml`) build a complete, dynamic demo for any Docker host instead, with the free sample videos below: the image downloads the CMS from the main repository, adds these videos and creates a demo database (public access, administration closed).
 
 ## Sample videos
 
